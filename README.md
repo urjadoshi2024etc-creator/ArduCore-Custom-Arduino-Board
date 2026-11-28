@@ -1,13 +1,10 @@
 <div align="center">
-
 # ⚡ ArduCore
 
 ### My Own Arduino Development Board
 
 <img src="assets/ArduCore_Banner.png" alt="ArduCore Banner" width="900">
-
 </div>
-
 ---
 
 ### So Why did I make a PCB named ArduCore?
@@ -15,7 +12,6 @@
 I wanted to go one step deeper.
 
 > Instead of using a ready-made Arduino board, I designed the **microcontroller circuit, power section, reset circuit, clock circuit, headers, and PCB layout myself**.
-
 > I wanted my own Arduino Devboard so made this project 
 
 ---
@@ -109,10 +105,3 @@ This project is submitted under the **B-Tier ($25 max)** hardware grant for cust
 1. Kicad
 2. Arduino IDE
 4. Github
-
-
---- This project started with a simple question ---
-
-> **"What's actually inside an Arduino?"**
-
-### Build it. Break it. Understand it. Improve it.
